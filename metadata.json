@@ -1,0 +1,5 @@
+{
+  "name": "L-System Fractal Plotter",
+  "description": "Um visualizador avançado de fractais baseados em Sistemas-L (Lindenmayer Systems). Crie, edite e explore padrões geométricos complexos com suporte a gramáticas personalizadas, controle de ângulo e aleatoriedade.",
+  "requestFramePermissions": []
+}
