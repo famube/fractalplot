@@ -4,7 +4,42 @@ const createId = () => Math.random().toString(36).substr(2, 9);
 
 export const PRESETS: LSystemConfig[] = [
   {
-    name: "Árvore Fractal",
+    name: "Árvore Irregular",
+    axiom: "B",
+    rules: [
+      { id: createId(), predecessor: "A", successor: "AA" },
+      { id: createId(), predecessor: "B", successor: "A[[-B]+B-B]" }
+    ],
+    angle: 30,
+    iterations: 8,
+    initialLength: 5,
+    lengthReduction: 1,
+    startAngle: -90,
+    randomness: 0,
+    lineColor: "#08ff09", 
+    backgroundColor: "#0f172a",
+    lineWidth: 1
+  },
+  {
+    name: "Pinheiro",
+    axiom: "A",
+    rules: [
+      { id: createId(), predecessor: "A", successor: "F[+B][++B][-B][--B]FA" },
+      { id: createId(), predecessor: "B", successor: "F[+F][-F]" },
+      { id: createId(), predecessor: "F", successor: "B" }
+    ],
+    angle: 20,
+    iterations: 12,
+    initialLength: 5,
+    lengthReduction: 1,
+    startAngle: -90,
+    randomness: 0,
+    lineColor: "#4ade80",
+    backgroundColor: "#0f172a",
+    lineWidth: 1
+  },
+  {
+    name: "Árvore Regular",
     axiom: "0",
     rules: [
       { id: createId(), predecessor: "1", successor: "11" },
